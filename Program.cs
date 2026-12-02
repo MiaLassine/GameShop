@@ -1,4 +1,8 @@
-﻿namespace GameShop;
+﻿//Programme : Game Shop
+//Creator : Mia Lassine 107B
+//Date : 02/12/2026
+
+namespace GameShop;
 /*
     CONSIGNES
     Créer trois tableaux : 
@@ -18,6 +22,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] gameNames = { "Minecraft", "Mario Bros", "Super Smash Bros", "Mario Kart 8" };
+        int[] gamePrices = {24, 30, 18, 45};
+        int[] stockAmount = {100, 100, 10, 2};
+
     }
 }
