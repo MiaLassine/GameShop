@@ -31,7 +31,7 @@ class Program
         for (int i = 0; i < gameNames.Length; i++)
         {
             Console.WriteLine("----------------------------------------------------------------------");
-            Console.WriteLine("Jeu : " + gameNames[i] + " - Prix : " + gamePrices[i] + " - Stock : "  + stockAmount[i]);
+            Console.WriteLine("[" + (i + 1).ToString() + "]. " + "Jeu : " + gameNames[i] + " - Prix : " + gamePrices[i] + " - Stock : "  + stockAmount[i]);
         }
         Console.WriteLine("----------------------------------------------------------------------");
         Console.Write("Quel jeu souhaitez-vous acheter ? (1 - 4) : ");
@@ -40,7 +40,7 @@ class Program
         Console.Write("En combien d'exemplaires ? : ");
         int userGameNumberAnswer = Convert.ToInt32(Console.Read());
 
-        if (userMoney > gamePrices[userGameAnswer] * userGameNumberAnswer && stockAmount[userGameAnswer] > userGameNumberAnswer)
+        if (userMoney > gamePrices[userGameAnswer - 1] * userGameNumberAnswer && stockAmount[userGameAnswer - 1] > userGameNumberAnswer)
         {
             Console.WriteLine("----------------------------------------------------------------------");
             Console.WriteLine("Achat effectué !");
