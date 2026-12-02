@@ -24,7 +24,32 @@ class Program
     {
         string[] gameNames = { "Minecraft", "Mario Bros", "Super Smash Bros", "Mario Kart 8" };
         int[] gamePrices = {24, 30, 18, 45};
-        int[] stockAmount = {100, 100, 10, 2};
+        int[] stockAmount = {5, 1, 0, 8};
+
+        int userMoney = 100;
+
+        for (int i = 0; i < gameNames.Length; i++)
+        {
+            Console.WriteLine("----------------------------------------------------------------------");
+            Console.WriteLine("Jeu : " + gameNames[i] + " - Prix : " + gamePrices[i] + " - Stock : "  + stockAmount[i]);
+        }
+        Console.WriteLine("----------------------------------------------------------------------");
+        Console.Write("Quel jeu souhaitez-vous acheter ? (1 - 4) : ");
+        int userGameAnswer = Convert.ToInt32(Console.Read());
+        Console.WriteLine("----------------------------------------------------------------------");
+        Console.Write("En combien d'exemplaires ? : ");
+        int userGameNumberAnswer = Convert.ToInt32(Console.Read());
+
+        if (userMoney > gamePrices[userGameAnswer] * userGameNumberAnswer && stockAmount[userGameAnswer] > userGameNumberAnswer)
+        {
+            Console.WriteLine("----------------------------------------------------------------------");
+            Console.WriteLine("Achat effectué !");
+            Console.WriteLine("----------------------------------------------------------------------");
+        }
+        else
+        {
+            Console.WriteLine("Erreur lors de la transaction");
+        }
 
     }
 }
